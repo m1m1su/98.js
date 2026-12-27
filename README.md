@@ -4,8 +4,8 @@
 ```HTML
 <script src="https://cdn.jsdelivr.net/gh/m1m1su/98.css@main/98.js"></script>
 ```
-credit to esbuild: https://github.com/evanw/esbuild
-because khanacademy doesn't like the bundled svgs as inline css, I had to write some js that took them from the css and wrote them on the buttons that needed them. The scrollbars and the sliders still look a bit goofy, not like the originals, but they still look similarly styled with some box shadows
+credit to esbuild: https://github.com/evanw/esbuild <br>
+because khanacademy doesn't like the bundled svgs as inline css, I had to write some js that took them from the css and wrote them on the buttons that needed them. The scrollbars and the sliders still look a bit goofy, not like the originals, but they still look similarly styled with some box shadows <br>
 MIT License 
 
 ## 98.css
