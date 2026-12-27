@@ -2,7 +2,7 @@
 
 [98.css](https://github.com/jdan/98.css) by jdan, bundled using esbuild for use in Khan Academy, which restricts .css files from being able to be loaded.
 ```HTML
-<script src="https://cdn.jsdelivr.net/gh/m1m1su/98.css@main/98.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/m1m1su/98.js@main/98.js"></script>
 ```
 credit to esbuild: https://github.com/evanw/esbuild <br>
 because khanacademy doesn't like the bundled svgs as inline css, I had to write some js that took them from the css and wrote them on the buttons that needed them. The scrollbars and the sliders still look a bit goofy, not like the originals, but they still look similarly styled with some box shadows <br>
