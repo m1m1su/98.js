@@ -6,6 +6,8 @@
 ```
 credit to esbuild: https://github.com/evanw/esbuild
 because khanacademy doesn't like the bundled svgs as inline css, I had to write some js that took them from the css and wrote them on the buttons that needed them. The scrollbars and the sliders still look a bit goofy, not like the originals, but they still look similarly styled with some box shadows
+MIT License 
+
 ## 98.css
 
 <a href="https://npm.im/98.css"><img height="29" alt="npm" src="https://98badges.now.sh/api/version" /></a>
